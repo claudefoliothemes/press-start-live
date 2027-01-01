@@ -1,0 +1,25 @@
+{
+  "name": "press-start-live",
+  "version": "0.1.0",
+  "description": "An unofficial fan theme after the Nintendo Entertainment System, not affiliated with Nintendo. All of the art and the little game are original. A living room late at night in the 1980s, in chunky 8-bit pixel art drawn live on your graphics card. Right of the chat a wood-grain television glows on a low cabinet with its antenna up, and on the shelf under it sits the console: a light gray box with a darker stripe, a hinged door, two ports, a red power light, and two buttons. Left of the chat the two-button controller lies on the carpet with its cord running off to the console, beside a beanbag, a stack of blank gray cartridges, and a bowl of popcorn under a window with the moon in it. On the television a small side-scrolling game plays itself: a wizard in a pointed hat runs over grass, jumps the water, and picks up stars while the counter adds up, and the screen's light lies blue on the room. Move the pointer near the television or onto a red button and the wizard hops, and any button under the pointer lights up. Press for the old ritual: the picture breaks into garbled blocks, the screen blinks gray with the power light, and the game starts over. Now and then it does that without you. No logos, lettering, or characters from any real game are in it. With quiet sound: soft chip notes and the hum of the set.",
+  "author": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "homepage": "https://github.com/claudefoliothemes/press-start-live",
+  "license": "MIT",
+  "keywords": [
+    "theme",
+    "backdrop",
+    "fan-theme",
+    "retro",
+    "8-bit",
+    "pixel-art",
+    "console",
+    "crt",
+    "gaming",
+    "live",
+    "shader"
+  ],
+  "repository": "https://github.com/claudefoliothemes/press-start-live"
+}

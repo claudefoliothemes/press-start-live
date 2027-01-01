@@ -1,0 +1,17 @@
+{
+  "name": "press-start-live",
+  "owner": {
+    "name": "paul",
+    "url": "https://claudefolio.com/u/paul"
+  },
+  "metadata": {
+    "description": "An unofficial fan theme for the Claude Code desktop app: a 1980s living room in 8-bit pixel art, with a game console under a wood-grain television, a two-button controller, and a small original game on the screen, fan art after the Nintendo Entertainment System."
+  },
+  "plugins": [
+    {
+      "name": "press-start-live",
+      "source": "./",
+      "description": "An unofficial fan theme: a 1980s living room in 8-bit pixel art, with a game console under a wood-grain television, a two-button controller, and a small original game on the screen, fan art after the Nintendo Entertainment System."
+    }
+  ]
+}
